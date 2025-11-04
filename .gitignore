@@ -1,0 +1,4 @@
+# Project exclude paths
+/Backend/target/
+/Frontend/target/
+/Protocol/target/
